@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Newsworthy: the SWAP Force Message of the Day, working again</title>
+<meta name="description" content="A fan preservation project that brings back the Woodburrow Message of the Day sign in Skylanders SWAP Force on PS3. Point your console's DNS at our server: no patches, no mods.">
+<meta property="og:title" content="Still Newsworthy">
+<meta property="og:description" content="The Woodburrow Message of the Day sign in Skylanders SWAP Force (PS3), working again.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lurkalabs.xyz/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Skylanders SWAP Force · PS3 · fan preservation</p>
+    <h1>Still Newsworthy</h1>
+    <p class="lede">The Message of the Day sign in Woodburrow went dark when the game's online
+      servers shut down. It's lit again: a new message every day, the daily Elemental Power boost,
+      and the <em>Newsworthy</em> trophy.</p>
+
+    <div class="dns-card" aria-labelledby="dns-label">
+      <p id="dns-label" class="dns-label">Set your console's DNS to</p>
+      <div class="dns-row">
+        <code id="dns-ip" class="dns-ip">159.13.39.225</code>
+        <button id="copy" class="copy" type="button">Copy</button>
+      </div>
+      <p class="dns-note">Use it for <strong>both</strong> primary and secondary DNS.
+        No patches, no mods, nothing changed on your disc or console.</p>
+      <p class="status">Server status:
+        <img src="https://healthchecks.io/b/2/1f470010-6e1b-4c16-9b3f-0ef582b3bcd4.svg"
+             alt="Server status badge" height="20"></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section aria-labelledby="what">
+    <h2 id="what">What comes back</h2>
+    <ul class="ticks">
+      <li>The <strong>Message of the Day</strong> sign in Woodburrow lights up again.</li>
+      <li>Reading it opens the original story-scroll screen with a fresh message each day.</li>
+      <li>A daily buff: <strong>+10 Elemental Power</strong>.</li>
+      <li>The <strong>Newsworthy</strong> trophy can be earned again.</li>
+    </ul>
+    <p class="muted">Only the daily message is restored. Other online features stay as they are.</p>
+  </section>
+
+  <section aria-labelledby="setup">
+    <h2 id="setup">Set it up</h2>
+    <div class="cols">
+      <article class="card">
+        <h3>PlayStation 3</h3>
+        <ol>
+          <li><b>Settings</b> → <b>Network Settings</b> → <b>Internet Connection Settings</b> → <b>Custom</b>.</li>
+          <li>Choose Wired or Wireless as usual (for Wi-Fi, pick your network and enter its password).</li>
+          <li>IP Address Setting: <b>Automatic</b>. DHCP Host Name: <b>Do Not Set</b>.</li>
+          <li>DNS Setting: <b>Manual</b>. Primary DNS and Secondary DNS: <code>159.13.39.225</code>.</li>
+          <li>MTU: <b>Automatic</b>. Proxy Server: <b>Do Not Use</b>. UPnP: <b>Enable</b>.</li>
+          <li>Save, then <b>Test Connection</b>.</li>
+        </ol>
+      </article>
+      <article class="card">
+        <h3>RPCS3</h3>
+        <ol>
+          <li>You need an RPCN account (RPCS3's online service).</li>
+          <li><b>Configuration</b> → <b>Network</b>: Network status <b>Connected</b>, PSN status <b>RPCN</b>.</li>
+          <li>DNS: <code>159.13.39.225</code>. Leave <b>IP/Hosts switches</b> empty.</li>
+          <li>Save, and restart the game if it was running.</li>
+        </ol>
+      </article>
+    </div>
+    <p>Then start SWAP Force, sign in when the game asks, and walk up to the Message of the Day
+      sign in Woodburrow. The message changes at <b>midnight UTC</b>
+      (10–11 am on the east coast of Australia).</p>
+    <p class="muted">Tested on RPCS3 with the North American release (BLUS31076). A real PS3
+      should work the same way but hasn't been confirmed yet.</p>
+  </section>
+
+  <section aria-labelledby="numbers">
+    <h2 id="numbers">Portal Masters reading the news</h2>
+    <div class="stats">
+      <div class="stat"><span class="num" id="s-today">–</span><span class="lbl">players today</span></div>
+      <div class="stat"><span class="num" id="s-week">–</span><span class="lbl">players this week</span></div>
+      <div class="stat"><span class="num" id="s-views">–</span><span class="lbl">sign readings, all time</span></div>
+    </div>
+    <figure class="chart-wrap">
+      <div id="chart" class="chart" role="img" aria-label="Players per day, last 30 days"></div>
+      <figcaption class="muted">Players per day, last 30 days (UTC).
+        <span id="s-since"></span> Updated hourly.</figcaption>
+    </figure>
+    <details>
+      <summary>How we count, and what we don't keep</summary>
+      <p>A player is one PSN account signing in on a given day. To tell accounts apart without
+        storing them, the server mixes each account ID with a random secret that exists only in
+        memory and is replaced every day (and every week, for the weekly number). Only the totals
+        are saved. The server doesn't log your IP address or PSN name.</p>
+      <p>The numbers are approximate: a server restart in the middle of a day can count someone
+        twice. A "sign reading" is one download of the day's message.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">Questions</h2>
+    <details>
+      <summary>Is this safe for my console and account?</summary>
+      <p>The server only answers for the game's old message-server names and passes every other
+        lookup straight on to public DNS (Cloudflare and Google), so PSN and everything else keep
+        working as normal. Your sign-in still goes to PSN or RPCN; we never see a password.
+        Nothing is installed or changed on the console.</p>
+    </details>
+    <details>
+      <summary>How do I undo it?</summary>
+      <p>Set DNS back to <b>Automatic</b> in the same network settings (or clear the DNS field in
+        RPCS3). That's all.</p>
+    </details>
+    <details>
+      <summary>Does it work with other games?</summary>
+      <p>Other games keep working because every other lookup is passed through. But while your
+        console uses this DNS, it relies on our server being up; if it's ever down, switch DNS
+        back to Automatic.</p>
+    </details>
+    <details>
+      <summary>Which versions of the game?</summary>
+      <p>Tested with the North American PS3 release, BLUS31076. Other regions may work; if you try
+        one, we'd love to know how it went.</p>
+    </details>
+    <details>
+      <summary>Why does it need my DNS?</summary>
+      <p>The game looks up its message server by name. Pointing DNS at us makes that name lead to
+        our replacement server, without patching the game.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Still Newsworthy is an unofficial fan preservation project. It is not affiliated with,
+      endorsed by or connected to Activision, Vicarious Visions, Toys for Bob or Sony Interactive
+      Entertainment. Skylanders and SWAP Force are trademarks of Activision Publishing, Inc.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
