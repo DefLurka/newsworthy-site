@@ -1,6 +1,6 @@
 # Still Newsworthy: landing page
 
-Static site for https://lurkalabs.xyz/, served by GitHub Pages from `main` (root).
+Static site for https://newsworthy.lurkalabs.xyz/, served by GitHub Pages from `main` (root).
 Plain HTML/CSS/JS, no build step, no external fonts or trackers.
 
 - `index.html`, `style.css`, `app.js`: the page.
