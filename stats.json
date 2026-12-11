@@ -2,19 +2,19 @@
  "all_time": {
   "player_days": 1,
   "since": "2026-12-11",
-  "views": 1
+  "views": 7
  },
  "days": [
   {
    "date": "2026-12-11",
    "players": 1,
-   "views": 1
+   "views": 7
   }
  ],
  "today": {
   "date": "2026-12-11",
   "players": 1,
-  "views": 1
+  "views": 7
  },
  "week": {
   "players": 1,
