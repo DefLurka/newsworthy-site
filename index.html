@@ -15,48 +15,25 @@
 <body>
 
 <header class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">Skylanders SWAP Force · PS3 &amp; RPCS3</p>
-      <h1>Still Newsworthy</h1>
-      <p class="lede">The Message of the Day sign in Woodburrow stopped working when the game's
-        online servers were shut down. This server brings it back, along with the daily Elemental
-        Power bonus and the <em>Newsworthy</em> trophy.</p>
+  <div class="wrap">
+    <p class="eyebrow">Skylanders SWAP Force · PS3 &amp; RPCS3</p>
+    <h1>Still Newsworthy</h1>
+    <p class="lede">The Message of the Day sign in Woodburrow stopped working when the game's
+      online servers were shut down. This server brings it back, along with the daily Elemental
+      Power bonus and the <em>Newsworthy</em> trophy.</p>
 
-      <div class="dns-card" aria-labelledby="dns-label">
-        <p id="dns-label" class="dns-label">DNS server</p>
-        <div class="dns-row">
-          <code id="dns-ip" class="dns-ip">159.13.39.225</code>
-          <button id="copy" class="copy" type="button">Copy</button>
-        </div>
-        <p class="dns-note">Put it in as both the primary and secondary DNS on your console.
-          You don't need to patch or mod anything.</p>
-        <p class="status">Server status
-          <img src="https://healthchecks.io/b/2/1f470010-6e1b-4c16-9b3f-0ef582b3bcd4.svg"
-               alt="Server status" height="20"></p>
+    <div class="dns-card" aria-labelledby="dns-label">
+      <p id="dns-label" class="dns-label">DNS server</p>
+      <div class="dns-row">
+        <code id="dns-ip" class="dns-ip">159.13.39.225</code>
+        <button id="copy" class="copy" type="button">Copy</button>
       </div>
+      <p class="dns-note">Put it in as both the primary and secondary DNS on your console.
+        You don't need to patch or mod anything.</p>
+      <p class="status">Server status
+        <img src="https://healthchecks.io/b/2/1f470010-6e1b-4c16-9b3f-0ef582b3bcd4.svg"
+             alt="Server status" height="20"></p>
     </div>
-
-    <svg class="hero-art" viewBox="0 0 320 320" role="img" aria-label="Illustration of a wooden sign with a message scroll pinned to it">
-      <ellipse class="glow" cx="160" cy="120" rx="130" ry="100"/>
-      <ellipse class="ground" cx="160" cy="296" rx="120" ry="14"/>
-      <rect class="wood-dark" x="148" y="150" width="24" height="148" rx="4"/>
-      <rect class="wood" x="40" y="46" width="240" height="138" rx="14"/>
-      <rect class="wood-dark" x="40" y="164" width="240" height="20" rx="8"/>
-      <circle class="nail" cx="58" cy="64" r="4"/><circle class="nail" cx="262" cy="64" r="4"/>
-      <circle class="nail" cx="58" cy="166" r="4"/><circle class="nail" cx="262" cy="166" r="4"/>
-      <rect class="scroll-roll" x="82" y="56" width="156" height="14" rx="7"/>
-      <rect class="scroll" x="90" y="64" width="140" height="92"/>
-      <rect class="scroll-roll" x="82" y="150" width="156" height="14" rx="7"/>
-      <rect class="ink" x="108" y="80" width="104" height="9" rx="4"/>
-      <rect class="ink-soft" x="104" y="100" width="112" height="5" rx="2.5"/>
-      <rect class="ink-soft" x="104" y="112" width="104" height="5" rx="2.5"/>
-      <rect class="ink-soft" x="104" y="124" width="112" height="5" rx="2.5"/>
-      <rect class="ink-soft" x="104" y="136" width="70" height="5" rx="2.5"/>
-      <path class="spark s1" d="M286 26l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
-      <path class="spark s2" d="M26 104l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z"/>
-      <path class="spark s3" d="M300 132l3 7.5 7.5 3-7.5 3-3 7.5-3-7.5-7.5-3 7.5-3z"/>
-    </svg>
   </div>
 </header>
 
@@ -108,33 +85,6 @@
     <p>When the game starts, it looks up the address of its old message server. With your DNS set
       to this server, that lookup points here instead, and the game downloads the day's message
       from us. Every other lookup gets passed on to Cloudflare or Google as usual.</p>
-    <div class="flow" role="img" aria-label="Diagram: your console asks the Still Newsworthy DNS server for addresses. The game's message server name is answered with our server, which sends today's message. Everything else is passed on to Cloudflare or Google, so PSN and other games work normally.">
-      <div class="node">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="20" rx="4"/><circle cx="16" cy="24" r="3"/><circle cx="32" cy="24" r="3"/></svg>
-        <span>Your PS3 or RPCS3</span>
-      </div>
-      <div class="arrow" aria-hidden="true"></div>
-      <div class="node accent">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l15 6v11c0 9-6 15-15 19-9-4-15-10-15-19V12z"/></svg>
-        <span>Still Newsworthy DNS</span>
-      </div>
-      <div class="branches">
-        <div class="branch">
-          <span class="tag">the game's message server</span>
-          <div class="node">
-            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="32" rx="3"/><path d="M16 17h16M16 24h16M16 31h10"/></svg>
-            <span>Our server sends today's message</span>
-          </div>
-        </div>
-        <div class="branch">
-          <span class="tag">everything else</span>
-          <div class="node">
-            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M8 24h32M24 8c-6 6-6 26 0 32M24 8c6 6 6 26 0 32"/></svg>
-            <span>Cloudflare or Google, so PSN and other games work like normal</span>
-          </div>
-        </div>
-      </div>
-    </div>
   </section>
 
   <section aria-labelledby="numbers">
