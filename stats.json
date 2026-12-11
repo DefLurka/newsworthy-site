@@ -1,17 +1,23 @@
 {
  "all_time": {
-  "player_days": 0,
+  "player_days": 1,
   "since": "2026-12-11",
-  "views": 0
+  "views": 1
  },
- "days": [],
+ "days": [
+  {
+   "date": "2026-12-11",
+   "players": 1,
+   "views": 1
+  }
+ ],
  "today": {
   "date": "2026-12-11",
-  "players": 0,
-  "views": 0
+  "players": 1,
+  "views": 1
  },
  "week": {
-  "players": 0,
+  "players": 1,
   "week": "2026-W50"
  }
 }
